@@ -9,6 +9,8 @@ Kanban-доска с совместной работой в реальном в�
 ![Prisma](https://img.shields.io/badge/Prisma-6-2d3748?logo=prisma&logoColor=white)
 ![CI](https://github.com/HBBoy102011/kanban-realtime/actions/workflows/ci.yml/badge.svg)
 
+![Доска Kanban Realtime](docs/screenshots/board.jpg)
+
 ## Возможности
 
 **Обязательные (MVP)**
